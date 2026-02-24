@@ -1,0 +1,8 @@
+streamlit
+openai
+python-dotenv
+PyPDF2
+faiss-cpu
+langchain
+langchain-openai
+langchain-community
